@@ -5,7 +5,6 @@ The algorithm essentially "smooths" out a closed curve by moving it in the direc
 
 Instructions: Draw and close curves to begin the flow. You can pause the flow by pressing space. 
 
-2026 update: The 2022 version of this was a very rudimentary prototype I did for learning purposes back in undergrad. I did not handle parameterization very well so points would often "bunch up" along the curve as the flow progressed. As a result, different parts of a curve would sometimes flow at different rates and this would mess with the the general smoothing effect seen in CSF. You can see what this looked like in the video for the old version. I rewrote it in 2026 to deal with these parameterization issues. 
+2026 update: The 2022 version of this was a very rudimentary prototype I did for learning purposes back in undergrad. I did not handle parameterization very well so points would often "bunch up" along the curve as the flow progressed, which progressively slowed the flow. Moreover, different parts of a curve would sometimes flow at different rates and this would mess with the the general smoothing effect seen in CSF. You can see what this looked like in the video for the old version. I rewrote it in 2026 to deal with these parameterization issues. 
 
 I also made [a version of this in Desmos](https://www.desmos.com/calculator/6hd7y6eb4y), but it only supports one curve at a time. 
-
