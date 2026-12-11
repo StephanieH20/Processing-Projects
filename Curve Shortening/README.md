@@ -9,4 +9,4 @@ https://github.com/user-attachments/assets/02e3e8d0-6a8a-4919-9286-d5c683902fce
 
 I also made [a version of this in Desmos](https://www.desmos.com/calculator/6hd7y6eb4y), but it only supports one curve at a time:
 
-https://github.com/user-attachments/assets/757aee79-e30f-4365-8723-94ffc99bb364
+https://github.com/user-attachments/assets/5d8f2279-8e2c-4a0f-9900-4a391d7f3035
