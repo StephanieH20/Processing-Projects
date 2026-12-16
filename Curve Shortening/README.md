@@ -1,4 +1,4 @@
-I made the first version of this back in 2022, after hearing about Grigori Perelman's famous solution to the Poincare Conjecture. His proof used something called Ricci Flow. The 2D version of this is [curve-shortening flow](https://en.wikipedia.org/wiki/Curve-shortening_flow#), which this project illustrates. 
+I started this back in 2022, after hearing about Grigori Perelman's famous solution to the Poincare Conjecture. His proof used something called Ricci Flow. The 2D version of this is [curve-shortening flow](https://en.wikipedia.org/wiki/Curve-shortening_flow#), which this project illustrates. 
 The algorithm essentially "smooths" out a closed curve by moving it in the direction of its curvature, shrinking it down into a circle and then a point. For the sake of this demonstration, curves here are discrete curves, and during the flow, each point moves towards the average of its two neighbors. 
 
 Instructions: Draw and close curves to begin the flow. You can pause the flow by pressing space. 
