@@ -1,4 +1,4 @@
-From 2026. When you make the edges in a graph springs.
+From 2026. I was curious what making the edges of a graph into springs would look like and discovered what softbodies were. 
 
 Instructions: Draw a graph and press space. Then tug on the vertices to see what happens. Space toggles between edit and simulation modes. 
 
