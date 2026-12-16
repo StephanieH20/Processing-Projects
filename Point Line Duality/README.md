@@ -1,4 +1,4 @@
-From 2023. Request from my Programming Languages professor who wanted an illustration of Point-Line Duality. 
+Feb 2023
 
 Consider a set of points in the Cartesian plane. For each point p = (a, b), plot the line y = ax + b. Turns out the convex hull of the points corresponds to the upper and lower envelopes of the lines.
 
